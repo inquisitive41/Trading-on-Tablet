@@ -1,0 +1,6 @@
+{
+  "name": "UTIP — Universal Trading Intelligence Platform",
+  "description": "Профессиональная торговая аналитическая и алгоритмическая платформа: мультиграфики, 200+ индикаторов, Order Flow, Pine Script, Python IDE, MT4/MT5 Bridge, бэктестинг, торговые боты и AI-аналитика.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
